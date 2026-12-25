@@ -1,0 +1,13 @@
+# Fichiers compilés et exécutable
+*.o
+sysagenda
+
+# Données locales de l'agenda et fichiers temporaires
+data/
+*.csv
+*.tmp
+
+# Fichiers d'éditeurs / système
+.vscode/
+*.swp
+.DS_Store
