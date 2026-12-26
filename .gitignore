@@ -1,6 +1,7 @@
-# Fichiers compilés et exécutable
+# Fichiers compilés et exécutables
 *.o
 sysagenda
+sysagenda-web
 
 # Données locales de l'agenda et fichiers temporaires
 data/
